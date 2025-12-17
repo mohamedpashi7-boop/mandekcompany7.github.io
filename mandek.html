@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mandek Company</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+  }
+  header {
+    background-color: #007bff;
+    padding: 20px;
+    text-align: center;
+    color: white;
+  }
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+  }
+  .hero {
+    position: relative;
+    height: 450px;
+    overflow: hidden;
+  }
+  .slides {
+    display: flex;
+    width: 500%;
+    animation: slide 20s infinite;
+  }
+  .slides img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+  }
+  @keyframes slide {
+    0% {margin-left:0%;}
+    20% {margin-left:0%;}
+    25% {margin-left:-100%;}
+    45% {margin-left:-100%;}
+    50% {margin-left:-200%;}
+    70% {margin-left:-200%;}
+    75% {margin-left:-300%;}
+    95% {margin-left:-300%;}
+    100% {margin-left:0%;}
+  }
+  .hero-text {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
+    animation: fade 5s infinite alternate;
+  }
+  @keyframes fade {
+    0% {opacity: 0.6;}
+    100% {opacity: 1;}
+  }
+  main {
+    padding: 40px 20px;
+    text-align: center;
+  }
+  .services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+  }
+  .service-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 300px;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+  .service-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  footer {
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mandek Company</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="slides">
+    <img src="https://via.placeholder.com/1200x450?text=Professional+Services" alt="Slide 1">
+    <img src="https://via.placeholder.com/1200x450?text=Innovative+Solutions" alt="Slide 2">
+    <img src="https://via.placeholder.com/1200x450?text=Expert+Team" alt="Slide 3">
+    <img src="https://via.placeholder.com/1200x450?text=Global+Reach" alt="Slide 4">
+    <img src="https://via.placeholder.com/1200x450?text=Success" alt="Slide 5">
+  </div>
+  <div class="hero-text">Professional Solutions, Exceptional Service</div>
+</div>
+
+<main>
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service-card">
+      <img src="https://via.placeholder.com/300x180?text=Consulting" alt="Consulting">
+      <h3>Consulting</h3>
+      <p>Expert advice to help your business grow and succeed.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/300x180?text=Project+Management" alt="Project Management">
+      <h3>Project Management</h3>
+      <p>Efficient planning and execution of all types of projects.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/300x180?text=IT+Solutions" alt="IT Solutions">
+      <h3>IT Solutions</h3>
+      <p>Advanced technology services tailored to your needs.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  &copy; 2025 Mandek Company
+</footer>
+
+</body>
+</html>
